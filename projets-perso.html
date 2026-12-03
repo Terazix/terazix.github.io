@@ -45,6 +45,7 @@
                 <button class="filter-btn" data-filter="unity">Unity</button>
                 <button class="filter-btn" data-filter="unreal">Unreal</button>
                 <button class="filter-btn" data-filter="mobile">Mobile</button>
+                <button class="filter-btn" data-filter="java">Java</button>
             </div>
 
             <!-- Grille de projets -->
@@ -114,35 +115,51 @@
                     </div>
                 </article>
 
-                <!-- NOUVEAU Projet 3: Application SwiftUI (Mobile) -->
-                <article class="project-card mobile-project" data-category="mobile">
-                    <div class="project-media mobile-media">
-                        <video class="project-video mobile-video" 
-                               src="assets/videos/swiftui_app.mp4" 
-                               loop 
-                               autoplay 
-                               muted 
-                               playsinline>
-                            Votre navigateur ne supporte pas la balise vidéo.
-                        </video>
-                        <div class="media-overlay"></div>
+                <article class="project-card" data-category="unreal">
+                    <div class="project-media" style="display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 0.75rem; background: radial-gradient(circle at 50% 35%, #2e1065 0%, #0b0518 70%);">
+                        <span style="font-size: 4rem; line-height: 1;">🚀</span>
+                        <span style="font-weight: 600; color: var(--color-accent-light);">Extraction shooter</span>
                     </div>
                     <div class="project-content">
                         <div class="project-header">
-                            <h3 class="project-title">Application iOS</h3>
-                            <p class="project-subtitle">Développement Mobile - SwiftUI</p>
+                            <h3 class="project-title">Extraction shooter (nom à venir)</h3>
+                            <p class="project-subtitle">🚧 En cours de développement</p>
                         </div>
                         <p class="project-description">
-                            Application iOS native développée avec SwiftUI. Ce projet explore les patterns modernes de développement Apple, incluant la gestion d'état réactive, l'architecture MVVM, et l'intégration des APIs système iOS. L'application démontre une interface utilisateur fluide et responsive suivant les guidelines d'Apple.
+                            Un FPS multijoueur dans un univers spatial futuriste, entre Dark and Darker et Escape from Tarkov. On joue en équipe de 4 maximum contre des monstres et d'autres joueurs. Le but est de s'équiper de mieux en mieux, mais on peut tout perdre à chaque partie. C'est mon premier gros projet multijoueur sur Unreal, et je le fais sur mon temps libre, pour le plaisir.
                         </p>
                         <p class="project-role">
-                            <span class="role-label">Rôle :</span> Développeur iOS
+                            <span class="role-label">Rôle :</span> Développeur
                         </p>
                         <div class="project-skills">
-                            <span class="skill-bubble">SwiftUI</span>
-                            <span class="skill-bubble">Swift</span>
-                            <span class="skill-bubble">iOS</span>
-                            <span class="skill-bubble">MVVM</span>
+                            <span class="skill-bubble">Unreal Engine</span>
+                            <span class="skill-bubble">Multijoueur</span>
+                            <span class="skill-bubble">FPS</span>
+                            <span class="skill-bubble">PvPvE</span>
+                            <span class="skill-bubble">Coop</span>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="project-card" data-category="java">
+                    <div class="project-media" style="display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 0.75rem; background: radial-gradient(circle at 50% 35%, #14532d 0%, #06130b 70%);">
+                        <span style="font-size: 4rem; line-height: 1;">📋</span>
+                        <span style="font-weight: 600; color: var(--color-accent-light);">Tableau de tâches</span>
+                    </div>
+                    <div class="project-content">
+                        <div class="project-header">
+                            <h3 class="project-title">TaskFlow</h3>
+                            <p class="project-subtitle">🚧 En cours de réalisation</p>
+                        </div>
+                        <p class="project-description">
+                            Un tableau de tâches pour apprendre Java et Spring Boot. Je veux acquérir ces compétences, et ce projet est un bon moyen de m'entraîner sur du concret.
+                        </p>
+                        <p class="project-role">
+                            <span class="role-label">Rôle :</span> Développeur
+                        </p>
+                        <div class="project-skills">
+                            <span class="skill-bubble">Java</span>
+                            <span class="skill-bubble">Spring Boot</span>
                         </div>
                     </div>
                 </article>
@@ -151,7 +168,7 @@
                 <article class="project-card mobile-project" data-category="mobile">
                     <div class="project-media mobile-media">
                         <video class="project-video mobile-video" 
-                               src="assets/videos/flutter_app.mp4" 
+                               src="assets/videos/loko-app.mp4" 
                                loop 
                                autoplay 
                                muted 
@@ -162,20 +179,39 @@
                     </div>
                     <div class="project-content">
                         <div class="project-header">
-                            <h3 class="project-title">Application Cross-Platform</h3>
-                            <p class="project-subtitle">Développement Mobile - Flutter</p>
+                            <h3 class="project-title">Loko</h3>
+                            <p class="project-subtitle">Application mobile</p>
                         </div>
                         <p class="project-description">
-                            Application multiplateforme développée avec Flutter et Dart. Ce projet met en œuvre le développement cross-platform moderne avec une seule base de code pour iOS et Android. L'application intègre des animations fluides, une gestion d'état avancée avec Provider/Riverpod, et démontre les capacités de Flutter pour créer des expériences utilisateur natives.
+                            Application de jeux de soirée : Action ou Vérité, Je n'ai jamais, tirage au sort... Elle est faite avec Flutter, et un petit serveur Node.js génère les questions avec une IA.
                         </p>
                         <p class="project-role">
-                            <span class="role-label">Rôle :</span> Développeur Mobile Full-Stack
+                            <span class="role-label">Rôle :</span> Développeur mobile et back-end
                         </p>
                         <div class="project-skills">
                             <span class="skill-bubble">Flutter</span>
                             <span class="skill-bubble">Dart</span>
-                            <span class="skill-bubble">Cross-Platform</span>
-                            <span class="skill-bubble">Material Design</span>
+                            <span class="skill-bubble">Node.js</span>
+                            <span class="skill-bubble">API Mistral</span>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="project-card" data-category="mobile" style="grid-column: 1 / -1;">
+                    <div class="project-content">
+                        <div class="project-header">
+                            <h3 class="project-title">Application iOS</h3>
+                            <p class="project-subtitle">Projet d'apprentissage, non terminé</p>
+                        </div>
+                        <p class="project-description">
+                            Une application commencée avec SwiftUI pour découvrir le développement natif sur iPhone, qui m'intéressait. Je ne l'ai pas terminée, le but était surtout d'apprendre.
+                        </p>
+                        <p class="project-role">
+                            <span class="role-label">Rôle :</span> Développeur
+                        </p>
+                        <div class="project-skills">
+                            <span class="skill-bubble">Swift</span>
+                            <span class="skill-bubble">SwiftUI</span>
                         </div>
                     </div>
                 </article>
